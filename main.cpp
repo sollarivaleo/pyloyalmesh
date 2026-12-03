@@ -27,16 +27,42 @@ void text_length() {
     (void)n;
 }
 
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int silver_vale();
-extern "C" void prime_haven();
-extern "C" void gentle_thorn();
+extern "C" void clever_canyon();
+extern "C" void vivid_willow();
+extern "C" void lucid_beacon();
+extern "C" void lunar_marble();
 
 int main() {
     digit_count();
     reverse_text();
     mod_cycle();
     text_length();
-    prime_haven();
-    gentle_thorn();
+    sort_small();
+    sum_squares();
+    clever_canyon();
+    vivid_willow();
+    lucid_beacon();
+    lunar_marble();
     return silver_vale();
 }
